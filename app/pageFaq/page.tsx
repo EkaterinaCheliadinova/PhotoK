@@ -3,7 +3,6 @@
 import { useSearchParams } from "next/navigation";
 import texte from "../texte";
 import FormulaireContact from "../form";
-import { useState } from "react";
 import FaqItem from "../faqCompo";
 
 export default function PageMariage() {

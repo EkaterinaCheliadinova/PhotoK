@@ -9,7 +9,7 @@ Default behavior is safe:
 
 Examples:
   python3 scripts/optimize_images.py
-  python3 scripts/optimize_images.py --input public/images --output optimized-images
+  python3 scripts/optimize_images.py --input public/images --output public/optimized-images
   python3 scripts/optimize_images.py --format webp
   python3 scripts/optimize_images.py --in-place --max-dimension 2400
   python3 scripts/optimize_images.py --dry-run
@@ -67,7 +67,7 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--output",
-        default="optimized-images",
+        default="public/optimized-images",
         help="Output directory for optimized copies. Ignored with --in-place.",
     )
     parser.add_argument(
