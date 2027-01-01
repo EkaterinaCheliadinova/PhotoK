@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ekaterina Cheliadinova Photographie
 
-## Getting Started
+Source code of [www.ekaterinacheliadinova.com](https://www.ekaterinacheliadinova.com), a static Next.js site in French and English.
 
-First, run the development server:
+## How publishing works
+
+**Work on `main`. Never edit `gh-pages` by hand.**
+
+Each push to `main` updates the live site:
+
+1. **GitHub Actions** (`.github/workflows/deploy.yml`) builds `main` and replaces the contents of `gh-pages` with the result.
+2. **GitHub Pages** serves `gh-pages` at www.ekaterinacheliadinova.com.
+
+`public/CNAME` tells GitHub Pages which domain to use. Do not delete it. The domain's DNS records are managed at Namecheap.
+
+## Run it on your computer
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000. Run `npm run build` before pushing to check that the site builds.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Where things are
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Path | What it is |
+| --- | --- |
+| `app/page.jsx` | Home page |
+| `app/page*/` | The other pages (the folder name is the web address) |
+| `app/texte.js` | French and English texts, gallery links |
+| `app/data.js` | Which photos each gallery shows |
+| `public/images/` | Original photos |
+| `public/optimized-images/` | Lighter copies, the ones the site displays |
+| `scripts/optimize_images.py` | Makes the lighter copies |
+| `docs/seo-ideas.md` | Ideas for improving search visibility |
 
-## Learn More
+## Add a photo
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Put the original in `public/images/<gallery>/`.
+2. Create the lighter copies (needs Python and Pillow): `python scripts/optimize_images.py --format webp`
+3. Add the file name to the right list in `app/data.js`.

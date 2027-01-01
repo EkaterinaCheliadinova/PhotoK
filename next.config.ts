@@ -1,19 +1,8 @@
-// import type { NextConfig } from "next";
-
-// const nextConfig: NextConfig = {
-//   /* config options here */
-// };
-
-// export default nextConfig;
-
-
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",             // export statique
-  // basePath: "/PhotoK",          // nom du repo GitHub
-  // assetPrefix: "/PhotoK/",      // pour que CSS/JS soient trouvés
-  images: { unoptimized: true }, // pour ne pas utiliser le loader Next.js
+  output: "export", // static export, written to ./out
+  images: { unoptimized: true }, // the Next.js image loader needs a server
 };
 
 export default nextConfig;
