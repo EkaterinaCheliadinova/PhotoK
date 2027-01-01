@@ -1,9 +1,48 @@
 1:"$Sreact.fragment"
-2:I[47257,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bf4078a036eff2c.js"],"ClientPageRoot"]
-3:I[30463,["/_next/static/chunks/e379697b9657f609.js","/_next/static/chunks/b0e2360e755f90e3.js","/_next/static/chunks/dee600d3e3a21067.js"],"default"]
-6:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bf4078a036eff2c.js"],"OutletBoundary"]
-7:"$Sreact.suspense"
-0:{"buildId":"fuyN7L_IFrsmVRfJwftdi","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/dee600d3e3a21067.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
-4:{}
-5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
-8:null
+2:"/_next/static/chunks/3sm75mvknocc7.js"
+3:"/_next/static/chunks/25ir7psbz0zlg.js"
+4:"/_next/static/chunks/3kmekafcih-g-.js"
+5:I[79520,["$2","$3","$4"],""]
+6:"LanguageProvider"
+7:I[487,["$2","$3","$4"],"$6"]
+8:I[44706,["$2","$3","$4"],"default"]
+9:I[39756,["$2","$3","$4"],"default"]
+a:I[37457,["$2","$3","$4"],"default"]
+b:I[64543,["$2","$3","$4"],"default"]
+11:I[47257,["$2","$3","$4"],"ClientPageRoot"]
+12:"/_next/static/chunks/3gli98ld_ag93.js"
+13:I[30463,["$2","$3","$4","$12"],"default"]
+16:I[97367,["$2","$3","$4"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$2","$3","$4"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2","$3","$4"],"$1c"]
+:HL["/_next/static/chunks/0c2waoi4nihwu.css","style"]
+d:X
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"Component":"$13","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@14","$@15"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/3gli98ld_ag93.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$d"}}]]
+e:[["children",{"s":"pageFamille","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@f","v":null,"s":"$d"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0c2waoi4nihwu.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3sm75mvknocc7.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/25ir7psbz0zlg.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3kmekafcih-g-.js","async":true}]],["$","html",null,{"className":"k0OalW_variable JUuc8W_variable AVxyRq_variable pGp2TW_variable NaNDUW_variable","children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://www.ekaterinacheliadinova.com/#business\",\"name\":\"Ekaterina Cheliadinova Photographie\",\"url\":\"https://www.ekaterinacheliadinova.com\",\"image\":\"https://www.ekaterinacheliadinova.com/optimized-images/images/design/IMG_2322.jpg\",\"description\":\"Photographe de mariage et de couple en Rhône-Alpes, France.\",\"address\":{\"@type\":\"PostalAddress\",\"addressRegion\":\"Rhône-Alpes\",\"addressCountry\":\"FR\"},\"areaServed\":[{\"@type\":\"State\",\"name\":\"Rhône-Alpes\"},{\"@type\":\"Country\",\"name\":\"France\"}],\"email\":\"ekaterina.cheliadinova@gmail.com\",\"priceRange\":\"€€\",\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Services photographiques\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Photographie de mariage\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Séance photo couple\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Séance photo famille\"}}]}}"}}],["$","$L5",null,{"src":"https://www.googletagmanager.com/gtag/js?id=AW-17730427004","strategy":"afterInteractive"}],["$","$L5",null,{"id":"google-ads-tag","strategy":"afterInteractive","children":"\n            window.dataLayer = window.dataLayer || [];\n            function gtag(){dataLayer.push(arguments);}\n            gtag('js', new Date());\n            gtag('config', 'AW-17730427004');\n          "}]]}],["$","body",null,{"className":"font-poppins bg-white text-[#171717]","children":["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$Lb",null,{}]]}]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Photographe Famille Grenoble | Ekaterina Cheliadinova"}],["$","meta","1",{"name":"description","content":"Photographe famille à Grenoble, Lyon, Annecy et Chambéry. Séances photo en extérieur, à domicile ou en studio en Rhône-Alpes — Ekaterina Cheliadinova."}],["$","link","2",{"rel":"canonical","href":"https://www.ekaterinacheliadinova.com/pageFamille"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}],null]}],"$L29"]}],"p":"$@2a","v":null,"s":"$d"}},"u":"$@2b","b":"M4kgC3HEegXSBCWnMe9w2"}
+2c:I[27201,["$2","$3","$4"],"IconMark"]
+14:{}
+15:"$10:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+18:null
+1e:["$","link","3",{"rel":"alternate","hrefLang":"fr","href":"https://www.ekaterinacheliadinova.com/pageFamille?lang=fr"}]
+1f:["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://www.ekaterinacheliadinova.com/pageFamille?lang=en"}]
+20:["$","meta","5",{"property":"og:title","content":"Photographe Famille Grenoble | Ekaterina Cheliadinova"}]
+21:["$","meta","6",{"property":"og:description","content":"Photographe famille à Grenoble, Lyon, Annecy et Chambéry. Séances photo en extérieur, à domicile ou en studio en Rhône-Alpes."}]
+22:["$","meta","7",{"property":"og:url","content":"https://www.ekaterinacheliadinova.com/pageFamille"}]
+23:["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","9",{"name":"twitter:title","content":"Photographe Mariage Grenoble & Couple Rhône-Alpes | Ekaterina Cheliadinova"}]
+25:["$","meta","10",{"name":"twitter:description","content":"Photographe mariage à Grenoble et photographe couple en Rhône-Alpes. Disponible à Lyon, Annecy, Chambéry et partout en France."}]
+26:["$","meta","11",{"name":"twitter:image","content":"https://www.ekaterinacheliadinova.com/optimized-images/images/design/IMG_2322.jpg"}]
+27:["$","link","12",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
+28:["$","$L2c","13",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+2b:true
+d:C
+f:"$undefined"
+c:"$undefined"
+2a:"$undefined"
+19:"$undefined"

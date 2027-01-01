@@ -1,9 +1,53 @@
 1:"$Sreact.fragment"
-2:I[47257,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bf4078a036eff2c.js"],"ClientPageRoot"]
-3:I[29615,["/_next/static/chunks/e379697b9657f609.js","/_next/static/chunks/b0e2360e755f90e3.js","/_next/static/chunks/f803997269c0e170.js"],"default"]
-6:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/0bf4078a036eff2c.js"],"OutletBoundary"]
-7:"$Sreact.suspense"
-0:{"buildId":"fuyN7L_IFrsmVRfJwftdi","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/f803997269c0e170.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
-4:{}
-5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
-8:null
+2:"/_next/static/chunks/3sm75mvknocc7.js"
+3:"/_next/static/chunks/25ir7psbz0zlg.js"
+4:"/_next/static/chunks/3kmekafcih-g-.js"
+5:I[79520,["$2","$3","$4"],""]
+6:"LanguageProvider"
+7:I[487,["$2","$3","$4"],"$6"]
+8:I[44706,["$2","$3","$4"],"default"]
+9:I[39756,["$2","$3","$4"],"default"]
+a:I[37457,["$2","$3","$4"],"default"]
+b:I[64543,["$2","$3","$4"],"default"]
+f:I[47257,["$2","$3","$4"],"ClientPageRoot"]
+10:"/_next/static/chunks/1kirh88m-zwzj.js"
+11:I[29615,["$2","$3","$4","$10"],"default"]
+14:I[97367,["$2","$3","$4"],"OutletBoundary"]
+15:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2","$3","$4"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2","$3","$4"],"$1a"]
+:HL["/_next/static/chunks/0c2waoi4nihwu.css","style"]
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lf",null,{"Component":"$11","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@12","$@13"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/1kirh88m-zwzj.js","async":true}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0c2waoi4nihwu.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3sm75mvknocc7.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/25ir7psbz0zlg.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3kmekafcih-g-.js","async":true}]],["$","html",null,{"className":"k0OalW_variable JUuc8W_variable AVxyRq_variable pGp2TW_variable NaNDUW_variable","children":[["$","head",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"LocalBusiness\",\"@id\":\"https://www.ekaterinacheliadinova.com/#business\",\"name\":\"Ekaterina Cheliadinova Photographie\",\"url\":\"https://www.ekaterinacheliadinova.com\",\"image\":\"https://www.ekaterinacheliadinova.com/optimized-images/images/design/IMG_2322.jpg\",\"description\":\"Photographe de mariage et de couple en Rhône-Alpes, France.\",\"address\":{\"@type\":\"PostalAddress\",\"addressRegion\":\"Rhône-Alpes\",\"addressCountry\":\"FR\"},\"areaServed\":[{\"@type\":\"State\",\"name\":\"Rhône-Alpes\"},{\"@type\":\"Country\",\"name\":\"France\"}],\"email\":\"ekaterina.cheliadinova@gmail.com\",\"priceRange\":\"€€\",\"hasOfferCatalog\":{\"@type\":\"OfferCatalog\",\"name\":\"Services photographiques\",\"itemListElement\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Photographie de mariage\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Séance photo couple\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Séance photo famille\"}}]}}"}}],["$","$L5",null,{"src":"https://www.googletagmanager.com/gtag/js?id=AW-17730427004","strategy":"afterInteractive"}],["$","$L5",null,{"id":"google-ads-tag","strategy":"afterInteractive","children":"\n            window.dataLayer = window.dataLayer || [];\n            function gtag(){dataLayer.push(arguments);}\n            gtag('js', new Date());\n            gtag('config', 'AW-17730427004');\n          "}]]}],["$","body",null,{"className":"font-poppins bg-white text-[#171717]","children":["$","$L7",null,{"children":[["$","$L8",null,{}],["$","main",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}],["$","$Lb",null,{}]]}]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Photographe Mariage Grenoble & Couple Rhône-Alpes | Ekaterina Cheliadinova"}],["$","meta","1",{"name":"description","content":"Photographe mariage à Grenoble et photographe couple en Rhône-Alpes. Disponible à Lyon, Annecy, Chambéry et partout en France."}],["$","link","2",{"rel":"canonical","href":"https://www.ekaterinacheliadinova.com"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],"$L2e"]}],"p":"$@2f","v":null,"s":"$d"}},"u":"$@30","b":"M4kgC3HEegXSBCWnMe9w2"}
+31:I[27201,["$2","$3","$4"],"IconMark"]
+12:{}
+13:"$e:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+16:null
+1c:["$","link","3",{"rel":"alternate","hrefLang":"fr","href":"https://www.ekaterinacheliadinova.com/?lang=fr"}]
+1d:["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://www.ekaterinacheliadinova.com/?lang=en"}]
+1e:["$","meta","5",{"property":"og:title","content":"Photographe Mariage Grenoble & Couple Rhône-Alpes | Ekaterina Cheliadinova"}]
+1f:["$","meta","6",{"property":"og:description","content":"Photographe mariage à Grenoble et photographe couple en Rhône-Alpes. Disponible à Lyon, Annecy, Chambéry et partout en France."}]
+20:["$","meta","7",{"property":"og:url","content":"https://www.ekaterinacheliadinova.com"}]
+21:["$","meta","8",{"property":"og:site_name","content":"Ekaterina Cheliadinova"}]
+22:["$","meta","9",{"property":"og:locale","content":"fr_FR"}]
+23:["$","meta","10",{"property":"og:image","content":"https://www.ekaterinacheliadinova.com/optimized-images/images/design/IMG_2322.jpg"}]
+24:["$","meta","11",{"property":"og:image:width","content":"1200"}]
+25:["$","meta","12",{"property":"og:image:height","content":"800"}]
+26:["$","meta","13",{"property":"og:image:alt","content":"Ekaterina Cheliadinova — Photographe de Mariage en Rhône-Alpes"}]
+27:["$","meta","14",{"property":"og:type","content":"website"}]
+28:["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","16",{"name":"twitter:title","content":"Photographe Mariage Grenoble & Couple Rhône-Alpes | Ekaterina Cheliadinova"}]
+2a:["$","meta","17",{"name":"twitter:description","content":"Photographe mariage à Grenoble et photographe couple en Rhône-Alpes. Disponible à Lyon, Annecy, Chambéry et partout en France."}]
+2b:["$","meta","18",{"name":"twitter:image","content":"https://www.ekaterinacheliadinova.com/optimized-images/images/design/IMG_2322.jpg"}]
+2c:["$","link","19",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}]
+2d:["$","$L31","20",{}]
+2e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+30:true
+d:C
+c:"$undefined"
+2f:"$undefined"
+17:"$undefined"
